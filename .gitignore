@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment variables (Supabase URL / keys)
+.env
+.env*.local
+
+# Vercel
+.vercel
+
+# logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# TypeScript / Next
+*.tsbuildinfo
+next-env.d.ts

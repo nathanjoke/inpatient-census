@@ -1,5 +1,19 @@
 # Inpatient Census · Medical Male Ward 428 & 430
 
+> **English summary**
+>
+> A real-time inpatient census web app for two medical wards (428 and 430), built with
+> **Next.js (App Router), Supabase (PostgreSQL, Auth, Realtime) and Vercel**.
+>
+> - **Role-based access with PostgreSQL Row Level Security:** Ward 428 can add and edit patients; Ward 430 is read-only.
+> - **Realtime sync:** changes appear on every open screen immediately through Supabase Realtime.
+> - **Automatic data retention in the database:** triggers set timestamps that users cannot edit, and
+>   `pg_cron` runs every minute to remove "booked admission" entries after 24 hours and all entries after 7 days.
+> - **Tamper-proof audit log:** written by database triggers only, kept for 7 days.
+> - **Ward tools:** search and filters, patient detail view, A4 print layouts per patient and per category, CSV export, dark mode.
+>
+> Setup steps (in Thai) are below. The schema is in `supabase/schema.sql`. Sample data in `supabase/seed.sql` uses fictional patients.
+
 เวอร์ชันใช้งานจริงของไฟล์ `inpatient_census_v13_fromward.html`
 **Next.js (App Router) + Supabase (Postgres/Auth/Realtime) + Vercel**
 
